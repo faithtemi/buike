@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" contents="IE=edge">
+        <meta name="viewport" content="width=device-width"> 
+        <title>Buike's Pastry</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="container">
+        <h1>Buike's Pastry</h1>
+        <div class="navbar">
+            <ul>
+                <li><a href="#">HOME</a></li>
+                <li><a href="#">ABOUT</a></li>
+                <li><a href="#">MENU</a></li>
+                <li><a href="#">GALLERY</a></li>
+                <li><a href="#">TEAM</a></li>
+                <li><a href="#">CONTACT</a></li>
+                <li><a class="reservation" href="#">RESERVATION</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="content">
+        <h3>Welcome to Buike's Pastry</h3>
+        <h1>Rich Wealthy and Natural Food</h1>
+        <p>Buike's Pastry is restaurant in Nigeria, we have some amazing recipes and the most talented chefs in the country</p>
+    </div>
+    <div class="search">
+        <input type="text" placeholder="Search Food">
+    </div>
+</body>
+</html>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+    }
+
+    body{
+        background: rgba(0, 0, 0, 0.7) url(https://foodie.sysco.com/wp-content/uploads/2023/03/MicrosoftTeams-image-193-scaled.jpg) center center fixed;
+        background-size: cover;
+        background-blend-mode: darken;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .container h1{
+        color: orangered;
+        margin-left: 10px;
+        cursor: pointer;
+        font-size: 48px;
+    }
+
+    .navbar ul li{
+        display: inline-block;
+        padding: 18px;
+        text-transform: uppercase;
+        background-color: transparent;
+    }
+
+    .navbar ul li a{
+        text-decoration: none;
+        color: #fff;
+        padding: 4px;
+    }
+
+    .navbar ul li a:hover{
+        box-shadow: orangered;
+        background-color: rgb(218, 100, 58);
+        transition: 2s;
+    }
+
+    .navbar .reservation{
+        padding: 8px;
+        background-color: orangered;
+        transition: 3.5s;
+    }
+
+    .navbar .reservation:hover{
+        background-color: rgb(228, 142, 111);
+        transition: 2s;
+    }
+    .content{
+        position: absolute;
+        color: #fff;
+        top: 40%;
+        left: 30%;
+    }
+
+    .content h3{
+        font-family: sans-serif;
+        font-size: 20px;
+        margin-left: 30%;
+    }
+
+    .content h1{
+        font-size: 50px;
+    }
+
+    .content p{
+        text-align: center;
+        margin-top: 17px;
+    }
+
+    .search{
+        position: absolute;
+        margin-top: 26%;
+        margin-left: 42%;
+    }
+
+    .search input{
+        outline: none;
+        border: none;
+        padding: 12px 40px;
+        size: 1em;
+        width: 100%;
+    }
+</style>
